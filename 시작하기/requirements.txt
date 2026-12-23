@@ -1,0 +1,8 @@
+# SPC 결산 자동화 - 엔진(토큰 없는 버전)
+openpyxl
+xlrd
+lxml
+pymupdf
+pypdf
+pyzipper
+pywin32; sys_platform == "win32"
